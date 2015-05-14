@@ -87,7 +87,8 @@ Use the who command to fetch the current list of live users in the room.
 
 Request: `{id: "2", type: "who"}`
 
-Response: ```
+Response:
+```
 {
   id: "2", 
   type: "who-reply", 
