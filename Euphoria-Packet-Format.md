@@ -35,7 +35,10 @@ The `id` *should* be given in any packet sent by the client, and its value *shou
 Common Packet Components
 ========================
 
-Heim has data that is transmitted in several packet types and has the same format across those packets.
+Some common definitions used across many packets.
+
+<h4>timestamps</h4>
+The heim API uses timestamps to synchronize clients and server. These timestamps are long integers containing the number of seconds since the [Unix Epoch](http://en.wikipedia.org/wiki/Unix_time) in the GMT time zone. When sending the server timestamps, the same format is expected. 
 
 <h4>user</h4>
 | Field | Type | Description |
@@ -58,11 +61,11 @@ Sample:
 <h4>message</h4>
 | Field | Type | Description |
 | ----: | :------- |:--------|
-| time  | string | Timestamp of when the message was received by Heim. |
-| id  | string | Unique identifier for this message (unique within a room). |
-| parent  | string | Message id of the parent of this message. If blank, message is at top level. |
-| sender  | user | See [user](#user). |
-| content  | string | Content of message. |
+| time | [timestamp](#timestamp) | Time when server received the clients' send packet. |
+| id  | string | Id unique to the room that identifies this message. |
+| parent | string | Id of message this send is a reply to. |
+| sender | [user](#user)  | User that sent this send. |
+| content | string | Content of send to display in room. |
 | edited  | boolean | If true, this message has been edited (not implemented). |
 | deleted  | boolean | If true, this message has been deleted (not implemented). |
 Sample:
@@ -103,7 +106,7 @@ Euphoria implements a second layer of pings & ping-replies on top of the system 
 
 | data field | Type | Description |
 | ----: | :------- |:--------|
-| time | integer | GMT timestamp of number of seconds since the start of the epoch |
+| time | [timestamp](#timestamp) | Current time for the client. |
 
 Request: `{id: "1", type: "ping-reply", data: {time: 1431519995}}`
 
@@ -211,9 +214,15 @@ Response:
 Use the send command to send a message to the room's chat.
 
 Request: 
-`{id: "1", type: "send", data: {content: "hello ezzie"}}`
+| Data Field | Type | Description |
+| ----: | :------- |:--------|
+| content | string |  Content of the send. |
+| parent | string | If blank, this send will appear at the bottom of the chat. Otherwise, is the id of the send you are replying to. |
+
+`{id: "1", type: "send", data: {content: "hello ezzie", parent:""}}`
 
 Response:
+See [message](#message) for field descriptions.
 ``` 
 {
   id: "1",
@@ -247,8 +256,8 @@ Ping events are used by the server to detect clients that have frozen or timed o
 
 | Data Field | Type | Description |
 | ----: | :------- |:--------|
-| time | integer | GMT timestamp with second-level-precision of server time when this ping was generated |
-| next | integer | GMT timestamp with second-level-precision of the next ping-event the server will send |
+| time | [timestamp](#timestamp) | Time when this ping was generated. |
+| next | [timestamp](#timestamp) | Scheduled time for next ping-event. |
 Sample:
 ```
 {
@@ -263,7 +272,7 @@ Sample:
 
 A snapshot event is sent when a client first connects and acts as a combination [log-reply](#log) and [who-reply](#who) packet. 
 
-| Field | Type | Description |
+| Data Field | Type | Description |
 | ----: | :------- |:--------|
 | identity | string | Your clients unique id. This is the same value as id in [user](#user). |
 | session_id| string | Same data as session_id in [user](#user). |
@@ -329,7 +338,7 @@ Sample:
 ```
 <h4>send-event</h4>
 
-For each message sent by a client, Heim will send a send-event packet to the other clients. The sending client will receive a [send-reply](#send)
+For each message sent by a client, Heim will send a send-event packet to the other clients. The sending client will receive a [send-reply](#send), which has an identical format. Both these events are a single [message](#message) with a type field to indicate its context. 
 
 ```
 {
@@ -353,7 +362,16 @@ For each message sent by a client, Heim will send a send-event packet to the oth
 
 <h4>nick-event</h4>
 
-Heim sends a nick-event to all clients in the same room as a user who changes their name. The sending client will receive a [nick-reply](#send)
+The server sends a nick-event to all clients in the same room as a user who changes their name. The sending client will receive a [nick-reply](#nick). 
+
+| Data Field | Type | Description |
+| ----: | :------- |:--------|
+| to | string | New display name for user.  |
+| from | string | Previous display name for user.  |
+| id | string | See [user](#user). |
+| server_id | string | See [user](#user). |
+| server_era | string | See [user](#user). |
+| session_id | string | See [user](#user). |
 ```
 {
   type: "nick-event",
@@ -368,6 +386,11 @@ Heim sends a nick-event to all clients in the same room as a user who changes th
 ```
 
 <h4>join-event</h4>
+
+A `join-event` is sent when a client joins a room. The data field contains the [user](#user) who has left the room.
+
+The client does not have to choose a name before joining a room, so the name field may be empty.
+
 Sample:
 ```
 {
@@ -381,6 +404,9 @@ Sample:
 }
 ```
 <h4>part-event</h4>
+
+A `part-event` is sent when a client leaves a room or times out. The data field contains the [user](#user) who has left the room.
+
 Sample:
 ```
 {
