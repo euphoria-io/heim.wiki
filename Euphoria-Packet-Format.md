@@ -91,10 +91,21 @@ The following commands are available to the client:
 
 | Type | Purpose |
 | ----: | :------- |
+| `ping-reply` | Respond to a ping from the server. |
 | `nick` | Modify the user's display name for this session. | 
 | `who` | Receive a listing of live users in the room. |
 | `log` | Receive the most recent chat history. |
 | `send` | Send a message to the room's chat. |
+
+<h4>ping-reply</h4>
+Euphoria implements a second layer of pings & ping-replies on top of the system built into websockets. Clients will occasionally receive a [ping-event](#ping-event) and *must* reply with a `ping-reply` or the server will close the connection.
+
+
+| data field | Type | Description |
+| ----: | :------- |:--------|
+| time | integer | GMT timestamp of number of seconds since the start of the epoch |
+
+Request: `{id: "1", type: "ping-reply", data: {time: 1431519995}}`
 
 <h4>nick</h4>
 
@@ -232,6 +243,12 @@ Asynchronous Packets
 These packets are sent by the server, sometimes in response to packets from other clients or packets from your client.
 
 <h4>ping-event</h4>
+Ping events are used by the server to detect clients that have frozen or timed out. They can also be used by clients to detect connection or server failures.
+
+| Data Field | Type | Description |
+| ----: | :------- |:--------|
+| time | integer | GMT timestamp with second-level-precision of server time when this ping was generated |
+| next | integer | GMT timestamp with second-level-precision of the next ping-event the server will send |
 Sample:
 ```
 {
@@ -243,6 +260,9 @@ Sample:
 }
 ```
 <h4>snapshot-event</h4>
+
+A snapshot event is sent when a client first connects and acts as a combination [log-reply](#log) and [who-reply](#who) packet. 
+
 Sample:
 ```
 {
