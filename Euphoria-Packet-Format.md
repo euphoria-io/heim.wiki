@@ -388,7 +388,7 @@ The server sends a nick-event to all clients in the same room as a user who chan
 
 <h4>join-event</h4>
 
-A `join-event` is sent when a client joins a room. The data field contains the [user](#user) who has left the room.
+A `join-event` is sent when a client joins a room. The data field contains the [user](#user) who has entered the room.
 
 The client does not have to choose a name before joining a room, so the name field may be empty.
 
