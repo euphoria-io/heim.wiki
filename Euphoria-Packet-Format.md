@@ -87,7 +87,28 @@ Use the who command to fetch the current list of live users in the room.
 
 Request: `{id: "2", type: "who"}`
 
-Response: `{id: "2", type: "who-reply", data: [{id: "agent:61ea7b275e1248f5", name: "Logan", server_id:"heim.3", server_era:"00g5femcgk0lc", session_id:"61ea7b275e1248f5-00000236"}, {id: "agent:8ed8e41c4771ca4f", name: "Max", server_id:"heim.4", server_era:"00g5fg7f12ww0", session_id:"8ed8e41c4771ca4f-00000210"}]}
+Response: ```
+{
+  id: "2", 
+  type: "who-reply", 
+  data: [
+    {
+      id: "agent:61ea7b275e1248f5",
+      name: "Logan", 
+      server_id:"heim.3", 
+      server_era:"00g5femcgk0lc", 
+      session_id:"61ea7b275e1248f5-00000236"
+    },
+    {
+      id: "agent:8ed8e41c4771ca4f", 
+      name: "Max", 
+      server_id:"heim.4", 
+      server_era:"00g5fg7f12ww0", 
+      session_id:"8ed8e41c4771ca4f-00000210"
+    }
+  ]
+}
+```
 
 <h4>log</h4>
 
@@ -102,8 +123,32 @@ Response:
   id: "1",
   type: "log-reply",
   data: [
-    {time: 1418585692, sender: {id: "agent:8ed8e41c4771ca4f", name: "Max", server_id:"heim.4", server_era:"00g5fg7f12ww0", session_id:"8ed8e41c4771ca4f-00000210"}, content: "hi!", edited:null, deleted:null},
-    {time: 1418585697, sender: {id: "agent:8a55576975ce6e47", name: "Logan", server_id:"heim.3", server_era:"00g5femcgk0lc", session_id:"61ea7b275e1248f5-00000236"}, content: "j0!", edited:null, deleted:null}
+    {
+      time: 1418585692,
+      sender: {
+        id: "agent:8ed8e41c4771ca4f", 
+        name: "Max", 
+        server_id:"heim.4", 
+        server_era:"00g5fg7f12ww0", 
+        session_id:"8ed8e41c4771ca4f-00000210"
+      }, 
+      content: "hi!", 
+      edited:null, 
+      deleted:null
+    },
+    {
+      time: 1418585697,
+      sender: {
+        id: "agent:8a55576975ce6e47", 
+        name: "Logan", 
+        server_id:"heim.3", 
+        server_era:"00g5femcgk0lc", 
+        session_id:"61ea7b275e1248f5-00000236"
+    }, 
+    content: "j0!", 
+    edited:null, 
+    deleted:null
+  }
   ]
 }
 ```
