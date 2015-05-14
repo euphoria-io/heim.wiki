@@ -35,7 +35,54 @@ The `id` *should* be given in any packet sent by the client, and its value *shou
 Common Packet Components
 ========================
 
-Packets 
+Heim has data that is transmitted in several packet types and has the same format across those packets.
+
+<h4>user</h4>
+| Field | Type | Description |
+| ----: | :------- |:--------|
+| id  | string | |
+| server_id  | string | |
+| server_era  | string | |
+| session_id  | string | |
+Sample:
+```
+{
+  id: "agent:8ed8e41c4771ca4f", 
+  name: "Max", 
+  server_id:"heim.4", 
+  server_era:"00g5fg7f12ww0", 
+  session_id:"8ed8e41c4771ca4f-00000210",
+}
+```
+
+<h4>message</h4>
+| Field | Type | Description |
+| ----: | :------- |:--------|
+| time  | string | Timestamp of when the message was received by Heim. |
+| id  | string | Unique identifier for this message (unique within a room). |
+| parent  | string | Message id of the parent of this message. If blank, message is at top level. |
+| sender  | user | See [user](#user). |
+| content  | string | Content of message. |
+| edited  | boolean | If true, this message has been edited (not implemented). |
+| deleted  | boolean | If true, this message has been deleted (not implemented). |
+Sample:
+```
+{
+  time: 1418585715,
+  id:"00gd7wc0qgjcw",
+  parent: ""
+  sender: {
+    id: "agent:8ed8e41c4771ca4f", 
+    name: "Max", 
+    server_id:"heim.4", 
+    server_era:"00g5fg7f12ww0", 
+    session_id:"8ed8e41c4771ca4f-00000210"
+  }, 
+  content: "hi!", 
+  edited:null, 
+  deleted:null
+}
+```
 
 Client Commands
 ===============
@@ -70,7 +117,7 @@ Response:
 }
 ```
 
-Other users in the room will be notified of your name change. For a detailed description, see [nick-event](#nick-event)
+Other users in the room will be notified of your name change. For a detailed description, see [nick-event](#nick-event).
 
 <h4>who</h4>
 
@@ -116,7 +163,9 @@ Response:
   type: "log-reply",
   data: [
     {
-      time: 1418585692,
+      time: 1418585715,
+      id:"00gd7wc0qgjcw",
+      parent: "",
       sender: {
         id: "agent:8ed8e41c4771ca4f", 
         name: "Max", 
@@ -129,7 +178,9 @@ Response:
       deleted:null
     },
     {
-      time: 1418585697,
+      time: 1418585515,
+      id:"00gd7wc7m7z7k",
+      parent: "00gd7wc0qgjcw",
       sender: {
         id: "agent:8a55576975ce6e47", 
         name: "Logan", 
@@ -184,6 +235,9 @@ These packets are sent by the server, sometimes in response to packets from othe
 <h4>ping-event</h4>
 <h4>snapshot-event</h4>
 <h4>send-event</h4>
+
+For each message sent by a client, Heim will send a send-event packet to the other clients. The sending client will receive a [send-reply](#send)
+
 ```
 {
   type: "send-event",
@@ -206,7 +260,7 @@ These packets are sent by the server, sometimes in response to packets from othe
 
 <h4>nick-event</h4>
 
-Broadcast: 
+Heim sends a nick-event to all clients in the same room as a user who changes their name. The sending client will receive a [nick-reply](#send)
 ```
 {
   type: "nick-event",
