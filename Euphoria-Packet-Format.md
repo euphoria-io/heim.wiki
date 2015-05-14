@@ -50,11 +50,36 @@ Use the nick command to change the user's display name, for subsequent messages 
 
 Request: `{id: "1", type: "nick", data: {name: "Ezzie"}}`
 
-Response: `{id: "1", type: "nick", data: {id: "agent:61ea7b275e1248f5", name: "Ezzie", server_id:"heim.3", server_era:"00g5femcgk0lc", session_id:"373f7e9af9f00b71-00000236"}}`
+Response: 
+```
+{
+  id: "1", 
+  type: "nick-reply", 
+  data: {
+    id: "agent:61ea7b275e1248f5", 
+    name: "Ezzie", 
+    server_id:"heim.3", 
+    server_era:"00g5femcgk0lc", 
+    session_id:"373f7e9af9f00b71-00000236"
+  }
+}
+```
 
 The response will also be broadcast to all other users in the room.
 
-Broadcast: `{type: "nick-event", data: {id: "agent:61ea7b275e1248f5", to: "Ezzie", from: "Logan", server_id:"heim.3", server_era:"00g5femcgk0lc", session_id:"373f7e9af9f00b71-00000236"}}`
+Broadcast: 
+```
+{
+  type: "nick-event",
+  data: {
+    id: "agent:61ea7b275e1248f5", 
+    to: "Ezzie", 
+    from: "Logan", 
+    server_id:"heim.3", 
+    server_era:"00g5femcgk0lc", 
+    session_id:"373f7e9af9f00b71-00000236"}
+}
+```
 
 <h4>who</h4>
 
