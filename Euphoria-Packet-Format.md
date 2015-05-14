@@ -8,7 +8,7 @@ Packets originating from the client will always receive a packet from the server
 The server may also send packets to the client asynchronously. For example, when a user says something in a room, a packet is broadcast to each other session connected to that room. An asynchronous packet could be transmitted before the response to a client packet is transmitted.
 
 Every packet shares a common top-level structure. Here is a sample ping, sent from the the server to the client on connect.
-```
+```js
 {
   type: "ping-event",
   data: {
@@ -20,7 +20,7 @@ Every packet shares a common top-level structure. Here is a sample ping, sent fr
 The `type`, and `data` fields are common to all packets. The `type` field specifies the command or event being communicated, and this determines the expected structure of the `data` field. This packet is an example of an asynchronous packet.
 
 Non-asynchronous packets use an `id` field:
-```
+```js
 {
   id: "1",
   type: "send",
@@ -48,7 +48,7 @@ The heim API uses timestamps to synchronize clients and server. These timestamps
 | server_era  | string | Internal heim API data. |
 | session_id  | string | Unique id of the users session. Combination of the users id and a per-session-nonce |
 Sample:
-```
+```js
 {
   id: "agent:8ed8e41c4771ca4f", 
   name: "Max", 
@@ -68,8 +68,9 @@ Sample:
 | content | string | Content of send to display in room. |
 | edited  | boolean | If true, this message has been edited (not implemented). |
 | deleted  | boolean | If true, this message has been deleted (not implemented). |
+
 Sample:
-```
+```js
 {
   time: 1418585715,
   id: "00gd7wc0qgjcw",
@@ -108,16 +109,22 @@ Euphoria implements a second layer of pings & ping-replies on top of the system 
 | ----: | :------- |:--------|
 | time | [timestamp](#timestamp) | Current time for the client. |
 
-Request: `{id: "1", type: "ping-reply", data: {time: 1431519995}}`
+Request: 
+```js
+{id: "1", type: "ping-reply", data: {time: 1431519995}}
+```
 
 <h4>nick</h4>
 
 Use the nick command to change the user's display name, for subsequent messages sent from the user and for subsequent listings of the room. The user will not be allowed to send messages to a room before sending a nick packet.
 
-Request: `{id: "1", type: "nick", data: {name: "Ezzie"}}`
+Request: 
+```js
+{id: "1", type: "nick", data: {name: "Ezzie"}}
+```
 
 Response: 
-```
+```js
 {
   id: "1", 
   type: "nick-reply", 
@@ -137,10 +144,13 @@ Other users in the room will be notified of your name change. For a detailed des
 
 Use the who command to fetch the current list of live users in the room.
 
-Request: `{id: "2", type: "who"}`
+Request: 
+```js
+{id: "2", type: "who"}
+```
 
 Response: 
-```
+```js
 {
   id: "2", 
   type: "who-reply", 
@@ -167,11 +177,14 @@ Response:
 
 Use the log command to fetch the latest *n* messages from the room's chat. 
 
-Request: `{id: "1", type: "log", data: {n: 50, before:"00c97lmxzgq9s"}}`
+Request: 
+```js
+{id: "1", type: "log", data: {n: 50, before:"00c97lmxzgq9s"}}
+```
 
 Response:
 
-```
+```js
 {
   id: "1",
   type: "log-reply",
@@ -219,11 +232,13 @@ Request:
 | content | string |  Content of the send. |
 | parent | string | If blank, this send will appear at the bottom of the chat. Otherwise, is the id of the send you are replying to. |
 
-`{id: "1", type: "send", data: {content: "hello ezzie", parent:""}}`
+```js
+{id: "1", type: "send", data: {content: "hello ezzie", parent:""}}
+```
 
 Response:
 See [message](#message) for field descriptions.
-``` 
+```js
 {
   id: "1",
   type: "send-reply",
@@ -259,7 +274,7 @@ Ping events are used by the server to detect clients that have frozen or timed o
 | time | [timestamp](#timestamp) | Time when this ping was generated. |
 | next | [timestamp](#timestamp) | Scheduled time for next ping-event. |
 Sample:
-```
+```js
 {
   type: "ping-event",
   data: {
@@ -280,7 +295,7 @@ A snapshot event is sent when a client first connects and acts as a combination 
 | listing | list of [user](#user)| Current users in this room. |
 | log | list of [message](#message) | Up to 50 messages of backlog. Equivalent to calling [log](#log). |
 Sample:
-```
+```js
 {
   type: "snapshot-event",
   data: {
@@ -340,7 +355,7 @@ Sample:
 
 For each message sent by a client, Heim will send a send-event packet to the other clients. The sending client will receive a [send-reply](#send), which has an identical format. Both these events are a single [message](#message) with a type field to indicate its context. 
 
-```
+```js
 {
   type: "send-event",
   data: {
@@ -372,7 +387,7 @@ The server sends a nick-event to all clients in the same room as a user who chan
 | server_id | string | See [user](#user). |
 | server_era | string | See [user](#user). |
 | session_id | string | See [user](#user). |
-```
+```js
 {
   type: "nick-event",
   data: {
@@ -393,7 +408,7 @@ A `join-event` is sent when a client joins a room. The data field contains the [
 The client does not have to choose a name before joining a room, so the name field may be empty.
 
 Sample:
-```
+```js
 {
   type: "join-event",
   data: {
@@ -410,7 +425,7 @@ Sample:
 A `part-event` is sent when a client leaves a room or times out. The data field contains the [user](#user) who has left the room.
 
 Sample:
-```
+```js
 {
   type: "part-event",
   data: {
