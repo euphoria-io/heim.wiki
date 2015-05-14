@@ -32,13 +32,18 @@ Non-asynchronous packets use an `id` field:
 
 The `id` *should* be given in any packet sent by the client, and its value *should* be unique in the lifetime of the connection. The server *must* include the same `id` when it sends the corresponding response packet, if an `id` was given.
 
+Common Packet Components
+========================
+
+Packets 
+
 Client Commands
 ===============
 
 The following commands are available to the client:
 
-| Type | Purpose | Example |
-| ----: | :------- | :------- |
+| Type | Purpose |
+| ----: | :------- |
 | `nick` | Modify the user's display name for this session. | 
 | `who` | Receive a listing of live users in the room. |
 | `log` | Receive the most recent chat history. |
@@ -65,21 +70,7 @@ Response:
 }
 ```
 
-The response will also be broadcast to all other users in the room.
-
-Broadcast: 
-```
-{
-  type: "nick-event",
-  data: {
-    id: "agent:61ea7b275e1248f5", 
-    to: "Ezzie", 
-    from: "Logan", 
-    server_id:"heim.3", 
-    server_era:"00g5femcgk0lc", 
-    session_id:"373f7e9af9f00b71-00000236"}
-}
-```
+Other users in the room will be notified of your name change. For a detailed description, see [nick-event](#nick-event)
 
 <h4>who</h4>
 
@@ -87,7 +78,7 @@ Use the who command to fetch the current list of live users in the room.
 
 Request: `{id: "2", type: "who"}`
 
-Response:
+Response: 
 ```
 {
   id: "2", 
@@ -158,10 +149,11 @@ Response:
 
 Use the send command to send a message to the room's chat.
 
-Request: `{id: "1", type: "send", data: {content: "hello ezzie"}}`
+Request: 
+`{id: "1", type: "send", data: {content: "hello ezzie"}}`
 
 Response:
-```
+``` 
 {
   id: "1",
   type: "send-reply",
@@ -182,9 +174,16 @@ Response:
 }
 ```
 
-The response will also be broadcast to all other users in the room.
+The response will also be broadcast to all other users in the room. For details, see [send-event](#send-event)
 
-Broadcast:
+Asynchronous Packets
+====================
+
+These packets are sent by the server, sometimes in response to packets from other clients or packets from your client.
+
+<h4>ping-event</h4>
+<h4>snapshot-event</h4>
+<h4>send-event</h4>
 ```
 {
   type: "send-event",
@@ -204,3 +203,23 @@ Broadcast:
   }
 }
 ```
+
+<h4>nick-event</h4>
+
+Broadcast: 
+```
+{
+  type: "nick-event",
+  data: {
+    id: "agent:61ea7b275e1248f5", 
+    to: "Ezzie", 
+    from: "Logan", 
+    server_id:"heim.3", 
+    server_era:"00g5femcgk0lc", 
+    session_id:"373f7e9af9f00b71-00000236"}
+}
+```
+
+<h4>nick-event</h4>
+<h4>join-event</h4>
+<h4>part-event</h4>
