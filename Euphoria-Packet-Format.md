@@ -263,6 +263,13 @@ Sample:
 
 A snapshot event is sent when a client first connects and acts as a combination [log-reply](#log) and [who-reply](#who) packet. 
 
+| Field | Type | Description |
+| ----: | :------- |:--------|
+| identity | string | Your clients unique id. This is the same value as id in [user](#user). |
+| session_id| string | Same data as session_id in [user](#user). |
+| version | string | Git hash of the current server build. |
+| listing | list of [user](#user)| Current users in this room. |
+| log | list of [message](#message) | Up to 50 messages of backlog. Equivalent to calling [log](#log). |
 Sample:
 ```
 {
