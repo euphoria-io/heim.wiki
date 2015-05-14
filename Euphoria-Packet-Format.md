@@ -187,12 +187,11 @@ Response:
         server_id:"heim.3", 
         server_era:"00g5femcgk0lc", 
         session_id:"61ea7b275e1248f5-00000236"
-    }, 
-    content: "j0!", 
-    edited:null, 
-    deleted:null
-  }
-  ]
+      }, 
+      content: "j0!", 
+      edited:null, 
+      deleted:null
+    }]
 }
 ```
 
@@ -233,7 +232,74 @@ Asynchronous Packets
 These packets are sent by the server, sometimes in response to packets from other clients or packets from your client.
 
 <h4>ping-event</h4>
+Sample:
+```
+{
+  type: "ping-event",
+  data: {
+    time:1428979816,
+    next:1428979846
+  }
+}
+```
 <h4>snapshot-event</h4>
+Sample:
+```
+{
+  type: "snapshot-event",
+  data: {
+    identity:"agent:4da8fa7375215589",
+    session_id:"4da8fa7375215589-00000246",
+    version:"801ea89a4e410b11410eb61c91971439904e66c0",
+    listing: [
+      {
+        id: "agent:61ea7b275e1248f5",
+        name: "Logan", 
+        server_id:"heim.3", 
+        server_era:"00g5femcgk0lc", 
+        session_id:"61ea7b275e1248f5-00000236"
+      },
+      {
+        id: "agent:8ed8e41c4771ca4f", 
+        name: "Max", 
+        server_id:"heim.4", 
+        server_era:"00g5fg7f12ww0", 
+        session_id:"8ed8e41c4771ca4f-00000210"
+      }],
+    log:[
+      {
+        time: 1418585715,
+        id:"00gd7wc0qgjcw",
+        parent: "",
+        sender: {
+          id: "agent:8ed8e41c4771ca4f", 
+          name: "Max", 
+          server_id:"heim.4", 
+          server_era:"00g5fg7f12ww0", 
+          session_id:"8ed8e41c4771ca4f-00000210"
+        }, 
+        content: "hi!", 
+        edited:null, 
+        deleted:null
+      },
+      {
+        time: 1418585515,
+        id:"00gd7wc7m7z7k",
+        parent: "00gd7wc0qgjcw",
+        sender: {
+          id: "agent:8a55576975ce6e47", 
+          name: "Logan", 
+          server_id:"heim.3", 
+          server_era:"00g5femcgk0lc", 
+          session_id:"61ea7b275e1248f5-00000236"
+        }, 
+        content: "j0!", 
+        edited:null, 
+        deleted:null
+      }]
+  }
+}
+```
 <h4>send-event</h4>
 
 For each message sent by a client, Heim will send a send-event packet to the other clients. The sending client will receive a [send-reply](#send)
@@ -274,6 +340,29 @@ Heim sends a nick-event to all clients in the same room as a user who changes th
 }
 ```
 
-<h4>nick-event</h4>
 <h4>join-event</h4>
+Sample:
+```
+{
+  type: "join-event",
+  data: {
+    id: "agent:61ea7b275e1248f5", 
+    name: "Logan", 
+    server_id:"heim.3", 
+    server_era:"00g5femcgk0lc", 
+    session_id:"373f7e9af9f00b71-00000236"}
+}
+```
 <h4>part-event</h4>
+Sample:
+```
+{
+  type: "part-event",
+  data: {
+    id: "agent:61ea7b275e1248f5", 
+    name: "Logan", 
+    server_id:"heim.3", 
+    server_era:"00g5femcgk0lc", 
+    session_id:"373f7e9af9f00b71-00000236"}
+}
+```
