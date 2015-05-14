@@ -43,10 +43,10 @@ The heim API uses timestamps to synchronize clients and server. These timestamps
 <h4>user</h4>
 | Field | Type | Description |
 | ----: | :------- |:--------|
-| id  | string | |
-| server_id  | string | |
-| server_era  | string | |
-| session_id  | string | |
+| id  | string | Global id of the user. Will be the same across rooms regardless of display name. Always begins with the string 'agent:'. |
+| server_id  | string | Identity of the heim server this user is connected to. |
+| server_era  | string | Internal heim API data. |
+| session_id  | string | Unique id of the users session. Combination of the users id and a per-session-nonce |
 Sample:
 ```
 {
