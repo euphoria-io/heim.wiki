@@ -52,9 +52,9 @@ Sample:
 {
   id: "agent:8ed8e41c4771ca4f", 
   name: "Max", 
-  server_id:"heim.4", 
-  server_era:"00g5fg7f12ww0", 
-  session_id:"8ed8e41c4771ca4f-00000210",
+  server_id: "heim.4", 
+  server_era: "00g5fg7f12ww0", 
+  session_id: "8ed8e41c4771ca4f-00000210"
 }
 ```
 
@@ -72,18 +72,18 @@ Sample:
 ```
 {
   time: 1418585715,
-  id:"00gd7wc0qgjcw",
+  id: "00gd7wc0qgjcw",
   parent: ""
   sender: {
     id: "agent:8ed8e41c4771ca4f", 
     name: "Max", 
-    server_id:"heim.4", 
-    server_era:"00g5fg7f12ww0", 
-    session_id:"8ed8e41c4771ca4f-00000210"
+    server_id: "heim.4", 
+    server_era: "00g5fg7f12ww0", 
+    session_id: "8ed8e41c4771ca4f-00000210"
   }, 
   content: "hi!", 
-  edited:null, 
-  deleted:null
+  edited: null, 
+  deleted: null
 }
 ```
 
@@ -148,16 +148,16 @@ Response:
     {
       id: "agent:61ea7b275e1248f5",
       name: "Logan", 
-      server_id:"heim.3", 
-      server_era:"00g5femcgk0lc", 
-      session_id:"61ea7b275e1248f5-00000236"
+      server_id: "heim.3", 
+      server_era: "00g5femcgk0lc", 
+      session_id: "61ea7b275e1248f5-00000236"
     },
     {
       id: "agent:8ed8e41c4771ca4f", 
       name: "Max", 
-      server_id:"heim.4", 
-      server_era:"00g5fg7f12ww0", 
-      session_id:"8ed8e41c4771ca4f-00000210"
+      server_id: "heim.4", 
+      server_era: "00g5fg7f12ww0", 
+      session_id: "8ed8e41c4771ca4f-00000210"
     }
   ]
 }
@@ -178,33 +178,33 @@ Response:
   data: [
     {
       time: 1418585715,
-      id:"00gd7wc0qgjcw",
+      id: "00gd7wc0qgjcw",
       parent: "",
       sender: {
         id: "agent:8ed8e41c4771ca4f", 
         name: "Max", 
-        server_id:"heim.4", 
-        server_era:"00g5fg7f12ww0", 
-        session_id:"8ed8e41c4771ca4f-00000210"
+        server_id: "heim.4", 
+        server_era: "00g5fg7f12ww0", 
+        session_id: "8ed8e41c4771ca4f-00000210"
       }, 
       content: "hi!", 
-      edited:null, 
-      deleted:null
+      edited: null, 
+      deleted: null
     },
     {
       time: 1418585515,
-      id:"00gd7wc7m7z7k",
+      id: "00gd7wc7m7z7k",
       parent: "00gd7wc0qgjcw",
       sender: {
         id: "agent:8a55576975ce6e47", 
         name: "Logan", 
-        server_id:"heim.3", 
-        server_era:"00g5femcgk0lc", 
-        session_id:"61ea7b275e1248f5-00000236"
+        server_id: "heim.3", 
+        server_era: "00g5femcgk0lc", 
+        session_id: "61ea7b275e1248f5-00000236"
       }, 
       content: "j0!", 
-      edited:null, 
-      deleted:null
+      edited: null, 
+      deleted: null
     }]
 }
 ```
@@ -229,17 +229,17 @@ See [message](#message) for field descriptions.
   type: "send-reply",
   data: {
     time: 1418585715,
-    id:"00gd6yy9hvksg",
-    parent:""
+    id: "00gd6yy9hvksg",
+    parent: ""
     sender: {
       id: "agent:4da8fa7375215589",
       name: "Ezzie",
-      server_id:"heim.1", 
-      server_era:"00g5fdwjzl91c", 
-      session_id:"4da8fa7375215589-00000246"},
+      server_id: "heim.1", 
+      server_era: "00g5fdwjzl91c", 
+      session_id: "4da8fa7375215589-00000246"},
     content: "hello ezzie",
-    edited:null,
-    deleted:null
+    edited: null,
+    deleted: null
   }
 }
 ```
@@ -263,8 +263,8 @@ Sample:
 {
   type: "ping-event",
   data: {
-    time:1428979816,
-    next:1428979846
+    time: 1428979816,
+    next: 1428979846
   }
 }
 ```
@@ -284,54 +284,54 @@ Sample:
 {
   type: "snapshot-event",
   data: {
-    identity:"agent:4da8fa7375215589",
-    session_id:"4da8fa7375215589-00000246",
-    version:"801ea89a4e410b11410eb61c91971439904e66c0",
+    identity: "agent:4da8fa7375215589",
+    session_id: "4da8fa7375215589-00000246",
+    version: "801ea89a4e410b11410eb61c91971439904e66c0",
     listing: [
       {
         id: "agent:61ea7b275e1248f5",
         name: "Logan", 
-        server_id:"heim.3", 
-        server_era:"00g5femcgk0lc", 
-        session_id:"61ea7b275e1248f5-00000236"
+        server_id: "heim.3", 
+        server_era: "00g5femcgk0lc", 
+        session_id: "61ea7b275e1248f5-00000236"
       },
       {
         id: "agent:8ed8e41c4771ca4f", 
         name: "Max", 
-        server_id:"heim.4", 
-        server_era:"00g5fg7f12ww0", 
-        session_id:"8ed8e41c4771ca4f-00000210"
+        server_id: "heim.4", 
+        server_era: "00g5fg7f12ww0", 
+        session_id: "8ed8e41c4771ca4f-00000210"
       }],
     log:[
       {
         time: 1418585715,
-        id:"00gd7wc0qgjcw",
+        id: "00gd7wc0qgjcw",
         parent: "",
         sender: {
           id: "agent:8ed8e41c4771ca4f", 
           name: "Max", 
-          server_id:"heim.4", 
-          server_era:"00g5fg7f12ww0", 
-          session_id:"8ed8e41c4771ca4f-00000210"
+          server_id: "heim.4", 
+          server_era: "00g5fg7f12ww0", 
+          session_id: "8ed8e41c4771ca4f-00000210"
         }, 
         content: "hi!", 
-        edited:null, 
-        deleted:null
+        edited: null, 
+        deleted: null
       },
       {
         time: 1418585515,
-        id:"00gd7wc7m7z7k",
+        id: "00gd7wc7m7z7k",
         parent: "00gd7wc0qgjcw",
         sender: {
           id: "agent:8a55576975ce6e47", 
           name: "Logan", 
-          server_id:"heim.3", 
-          server_era:"00g5femcgk0lc", 
-          session_id:"61ea7b275e1248f5-00000236"
+          server_id: "heim.3", 
+          server_era: "00g5femcgk0lc", 
+          session_id: "61ea7b275e1248f5-00000236"
         }, 
         content: "j0!", 
-        edited:null, 
-        deleted:null
+        edited: null, 
+        deleted: null
       }]
   }
 }
@@ -345,17 +345,17 @@ For each message sent by a client, Heim will send a send-event packet to the oth
   type: "send-event",
   data: {
     time: 1418585715,
-    id:"00gd6yy9hvksg",
-    parent:""
+    id: "00gd6yy9hvksg",
+    parent: ""
     sender: {
       id: "agent:4da8fa7375215589",
       name: "Ezzie",
-      server_id:"heim.1", 
-      server_era:"00g5fdwjzl91c", 
-      session_id:"4da8fa7375215589-00000246"},
+      server_id: "heim.1", 
+      server_era: "00g5fdwjzl91c", 
+      session_id: "4da8fa7375215589-00000246"},
     content: "hello ezzie",
-    edited:null,
-    deleted:null
+    edited: null,
+    deleted: null
   }
 }
 ```
@@ -379,9 +379,10 @@ The server sends a nick-event to all clients in the same room as a user who chan
     id: "agent:61ea7b275e1248f5", 
     to: "Ezzie", 
     from: "Logan", 
-    server_id:"heim.3", 
-    server_era:"00g5femcgk0lc", 
-    session_id:"373f7e9af9f00b71-00000236"}
+    server_id: "heim.3", 
+    server_era: "00g5femcgk0lc", 
+    session_id: "373f7e9af9f00b71-00000236"
+  }
 }
 ```
 
@@ -398,9 +399,10 @@ Sample:
   data: {
     id: "agent:61ea7b275e1248f5", 
     name: "Logan", 
-    server_id:"heim.3", 
-    server_era:"00g5femcgk0lc", 
-    session_id:"373f7e9af9f00b71-00000236"}
+    server_id: "heim.3", 
+    server_era: "00g5femcgk0lc", 
+    session_id: "373f7e9af9f00b71-00000236"
+  }
 }
 ```
 <h4>part-event</h4>
@@ -414,8 +416,9 @@ Sample:
   data: {
     id: "agent:61ea7b275e1248f5", 
     name: "Logan", 
-    server_id:"heim.3", 
-    server_era:"00g5femcgk0lc", 
-    session_id:"373f7e9af9f00b71-00000236"}
+    server_id: "heim.3", 
+    server_era: "00g5femcgk0lc", 
+    session_id: "373f7e9af9f00b71-00000236"
+  }
 }
 ```
