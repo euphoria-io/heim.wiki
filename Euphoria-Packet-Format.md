@@ -12,8 +12,8 @@ Every packet shares a common top-level structure. Here is a sample ping, sent fr
 {
   type: "ping-event",
   data: {
-    time:1428979816,
-    next:1428979846
+    time: 1428979816,
+    next: 1428979846
   }
 }
 ```
