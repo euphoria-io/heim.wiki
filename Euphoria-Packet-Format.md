@@ -61,7 +61,7 @@ Sample:
 <h4>message</h4>
 | Field | Type | Description |
 | ----: | :------- |:--------|
-| time | [timestamp](#timestamp) | Time when server received the clients' send packet. |
+| time | [timestamp](#timestamps) | Time when server received the clients' send packet. |
 | id  | string | Id unique to the room that identifies this message. |
 | parent | string | Id of message this send is a reply to. |
 | sender | [user](#user)  | User that sent this send. |
@@ -107,7 +107,7 @@ Euphoria implements a second layer of pings & ping-replies on top of the system 
 
 | data field | Type | Description |
 | ----: | :------- |:--------|
-| time | [timestamp](#timestamp) | Current time for the client. |
+| time | [timestamp](#timestamps) | Current time for the client. |
 
 Request: 
 ```js
@@ -271,8 +271,8 @@ Ping events are used by the server to detect clients that have frozen or timed o
 
 | Data Field | Type | Description |
 | ----: | :------- |:--------|
-| time | [timestamp](#timestamp) | Time when this ping was generated. |
-| next | [timestamp](#timestamp) | Scheduled time for next ping-event. |
+| time | [timestamp](#timestamps) | Time when this ping was generated. |
+| next | [timestamp](#timestamps) | Scheduled time for next ping-event. |
 Sample:
 ```js
 {
