@@ -227,6 +227,7 @@ Response:
 Use the send command to send a message to the room's chat.
 
 Request: 
+
 | Data Field | Type | Description |
 | ----: | :------- |:--------|
 | content | string |  Content of the send. |
