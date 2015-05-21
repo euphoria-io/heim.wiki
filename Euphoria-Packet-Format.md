@@ -1,3 +1,11 @@
+| Table Of Contents |
+| :---- | 
+| [Packets](#packets)  |
+| [Common Components](#common-packet-components) |
+| [Client Commands](#client-commands) |
+| [Asynchronous Packets](#asynchronous-packets) |
+
+
 Packets
 =======
 
