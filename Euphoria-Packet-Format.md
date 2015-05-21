@@ -95,11 +95,11 @@ The following commands are available to the client:
 
 | Type | Purpose |
 | ----: | :------- |
-| `ping-reply` | Respond to a ping from the server. |
-| `nick` | Modify the user's display name for this session. | 
-| `who` | Receive a listing of live users in the room. |
-| `log` | Receive the most recent chat history. |
-| `send` | Send a message to the room's chat. |
+| [ping-reply](#ping-reply) | Respond to a ping from the server. |
+| [nick](#nick) | Modify the user's display name for this session. | 
+| [who](#who) | Receive a listing of live users in the room. |
+| [log](#log) | Receive the most recent chat history. |
+| [send](#send) | Send a message to the room's chat. |
 
 <h4>ping-reply</h4>
 Euphoria implements a second layer of pings & ping-replies on top of the system built into websockets. Clients will occasionally receive a [ping-event](#ping-event) and *must* reply with a `ping-reply` or the server will close the connection.
@@ -264,6 +264,15 @@ The response will also be broadcast to all other users in the room. For details,
 
 Asynchronous Packets
 ====================
+
+| Type | Purpose |
+| ----: | :------- |
+| [ping-event](#ping-event) | Ping from the server. |
+| [snapshot-event](#snapshot-event) | History of current room and list of current users. | 
+| [send-event](#send-event) | Message from another user in the room. |
+| [nick-event](#nick-event) | Name change for another user in the room. |
+| [join-event](#join-event) | A new user joins the room. |
+| [part-event](#part-event) | A user leaves the room. |
 
 These packets are sent by the server, sometimes in response to packets from other clients or packets from your client.
 
