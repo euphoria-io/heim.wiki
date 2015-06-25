@@ -109,6 +109,8 @@ The following commands are available to the client:
 | [who](#who) | Receive a listing of live users in the room. |
 | [log](#log) | Receive the most recent chat history. |
 | [send](#send) | Send a message to the room's chat. |
+| [register-account](#register-account) | **coming soon** *Create a new account.* |
+| [login](#login) | **coming soon** *Log into an account.* |
 
 <h4>ping-reply</h4>
 Euphoria implements a second layer of pings & ping-replies on top of the system built into websockets. Clients will occasionally receive a [ping-event](#ping-event) and *must* reply with a `ping-reply` or the server will close the connection.
@@ -270,6 +272,138 @@ See [message](#message) for field descriptions.
 ```
 
 The response will also be broadcast to all other users in the room. For details, see [send-event](#send-event)
+
+<h4>register-account</h4>
+
+*Coming soon! This section describes a command that isn't available yet.*
+
+The `register-account` command creates a new account. This command can only be used in a session that is not logged in.
+
+To register an account, you must provide a contact address and a password. The contact address is a combination of **namespace** and **id**, which taken together provide a unique, verified, secret identity for the account.
+
+<h5>Request</h5>
+
+| Data Field | Type | Description |
+| ----: | :------- |:--------|
+| `namespace` | string | The type of the new account's primary contact address. See the table of supported namespaces below. |
+| `id` | string | The new account's primary contact address. |
+| `password` | string | A password for the account. |
+
+<h5>Supported Namespaces</h5>
+
+| Namespace | ID |
+| ---------: | :-- |
+| `email` | An email address. We may contact this address to verify it, send notifications, etc. |
+
+
+```js
+{
+  id: "1",
+  type: "register-account",
+  data: {
+    namespace: "email",
+    id: "logan@euphoria.io",
+    password: "hunter2"
+  }
+}
+```
+
+<h5>Failure Response (already logged in)</h5>
+
+```js
+{
+  id: "1",
+  type: "register-account-reply",
+  data: {
+    success: false,
+    failure_reason: "already logged in"
+  }
+}
+```
+
+<h5>Success Response</h5>
+
+```js
+{
+  id: "1",
+  type: "register-account-reply",
+  data: {
+    success: true,
+    account_id: "00khznsawxo1s"
+  }
+}
+{
+  type: "bounce-event",
+  data: {
+    reason: "authentication changed"
+  }
+}
+```
+
+Notice that you will receive a `bounce-event` upon successful login. This means that you must reconnect. If you reconnect with the same cookie, your new session will be logged in.
+
+<h4>login</h4>
+
+*Coming soon! This section describes a command that isn't available yet.*
+
+The `login` command logs into an account. This command can only be used in a session that is not logged in.
+
+<h5>Request</h5>
+
+The request data is the same as for the `register-account` command (see above).
+
+| Data Field | Type | Description |
+| ----: | :------- |:--------|
+| `namespace` | string | The type of the new account's primary contact address. See the table of supported namespaces below. |
+| `id` | string | The new account's primary contact address. |
+| `password` | string | A password for the account. |
+
+```js
+{
+  id: "1",
+  type: "login",
+  data: {
+    namespace: "email",
+    id: "logan@euphoria.io",
+    password: "123456"
+  }
+}
+```
+
+<h5>Failure response (invalid password)</h5>
+
+```js
+{
+  id: "1",
+  type: "login-reply",
+  data: {
+    success: false,
+    reason: "access denied"
+  }
+}
+```
+
+<h5>Success response</h5>
+
+```js
+{
+  id: "1",
+  type: "login-reply",
+  data: {
+    success: true,
+    account_id: "00khznsawxo1s"
+  }
+}
+{
+  type: "bounce-event",
+  data: {
+    reason: "authentication changed"
+  }
+}
+```
+
+Notice that you will receive a `bounce-event` upon successful registration. This means that you must reconnect. If you reconnect with the same cookie, your new session will be logged into the account just created.
+
 
 Asynchronous Packets
 ====================
