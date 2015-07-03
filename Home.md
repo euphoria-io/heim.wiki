@@ -7,7 +7,7 @@ Interested in writing a bot / library? [[Euphoria Packet Format]]
 ## Client libraries
 
 ### Python
-* https://github.com/jedevc/euphoria-python
+* https://github.com/jedevc/EuPy
 
 ### Haskell
 * https://github.com/MicheleCastrovilli/EuPhBot
