@@ -8,6 +8,7 @@ Interested in writing a bot / library? [[Euphoria Packet Format]]
 
 ### Python
 * https://github.com/jedevc/EuPy
+* https://github.com/CylonicRaider/basebot
 
 ### Haskell
 * https://github.com/MicheleCastrovilli/EuPhBot
