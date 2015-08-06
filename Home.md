@@ -6,9 +6,12 @@ Interested in writing a bot / library? [[Euphoria Packet Format]]
 
 ## Client libraries
 
-### Python
-* https://github.com/jedevc/EuPy
-* https://github.com/CylonicRaider/basebot
+### Go
+* https://github.com/cpalone/gobot
 
 ### Haskell
 * https://github.com/MicheleCastrovilli/EuPhBot
+
+### Python
+* https://github.com/jedevc/EuPy
+* https://github.com/CylonicRaider/basebot
