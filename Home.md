@@ -2,7 +2,7 @@ Euphoria is under early development, and this Wiki is no exception. If there's s
 
 # Developing clients / bots
 
-Interested in writing a bot / library? [[Euphoria Packet Format]]
+Interested in writing a bot / library? [Euphoria API](https://github.com/euphoria-io/heim/blob/master/doc/api.md)
 
 ## Client libraries
 
