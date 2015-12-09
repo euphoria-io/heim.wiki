@@ -36,6 +36,8 @@ We want to work on making individual rooms awesome first, before we start work o
 
 Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The [&music](https://euphoria.io/room/music) room has synced youtube music videos, allowing people to listen to music together. 
 
+Users cannot currently create rooms on their own, but they can be requested by [email](mailto:hi@euphoria.io).
+
 ### What is the left sidebar and how do I find it?
 
 The left sidebar is in **active development** and will change. Its not perfect, but contains some useful site features. 
