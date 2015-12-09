@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-This is a list of frequently asked questions that end-users tend to have about the basics of using euphoria. It is intentionally kept brief in order to not end up with a massively sprawling FAQ. If any of your questions aren't answered here, feel free to ask in [&townhall](https://euphoria.io/room/townhall/). Technical questions about the code are better for [&heim](https://euphoria.io/room/heim/).
+This is a list of frequently asked questions that end-users tend to have about the basics of using Euphoria. It is intentionally kept brief in order to not end up with a massively sprawling FAQ. If any of your questions aren't answered here, feel free to ask in [&townhall](https://euphoria.io/room/townhall/). Technical questions about the code are better for [&heim](https://euphoria.io/room/heim/).
 
 ### How do I use emoji?
 
@@ -12,7 +12,7 @@ Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bron
 
 Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
 
-Protip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if I wanted to autocomplete Neon :balloon:'s name, I could start typing "neo", hit the tab key, and it would autocomplete the full name.
+Protip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if you wanted to autocomplete Neon :balloon:'s name, you could start typing "neo", hit the tab key, and it would autocomplete the full name.
 
 ### Can I post pictures here?
 
@@ -34,7 +34,7 @@ Protip: tab+enter will open a new pane for the thread you are currently in. This
 
 We want to work on making individual rooms awesome first, before we start work on multi-room navigation. For the time being, people hear about other rooms through word-of-mouth. 
 
-Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The &music room has synced youtube music videos, allowing people to listen to music together. 
+Some popular rooms are [&welcome](https://euphoria.io/room/welcome), [&xkcd](https://euphoria.io/room/xkcd), [&space](https://euphoria.io/room/space), [&queer](https://euphoria.io/room/queer), and [&music](https://euphoria.io/room/music). The [&music](https://euphoria.io/room/music) room has synced youtube music videos, allowing people to listen to music together. 
 
 ### What is the left sidebar and how do I find it?
 
@@ -44,7 +44,7 @@ To access the sidebar, click the button in the upper left, beside the room name.
 
 ![left sidebar](http://i.imgur.com/04qqYxM.png)
 
-At the top of the bar, you'll find the option to create an account or sign into your account. If you are already signed in, it will be reflected there. Below this is the "conversations" section, which informs you when there has been activity in older threads. You can click them to view more details in a pop-out, and it also gives you the option to open that thread in a new pane. This can be super handy if there is an active thread you want to keep an eye on, but it has scrolled off the main page. 
+At the top of the bar, you'll find the option to create an account or sign into your existing account. If you are already signed in, it will be reflected there. Below this is the "conversations" section, which informs you when there has been activity in older threads. You can click them to view more details in a pop-out, and it also gives you the option to open that thread in a new pane. This can be super handy if there is an active thread you want to keep an eye on, but it has scrolled off the main page. 
 
 ![notifications pane](http://i.imgur.com/fzXnPqf.png)
 
@@ -55,7 +55,8 @@ Below the desktop notification menu is the section that notifies you of new mess
 ### What is a room host?
 
 `fill in this section`
-`link to hosting wiki page`
+
+`link to placeholder hosting wiki page`
 
 ### Is this project open source?
 
