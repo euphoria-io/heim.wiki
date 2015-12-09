@@ -16,7 +16,7 @@ Protip: to autocomplete nicknames of people you are talking to, type part of the
 
 ### Can I post pictures here?
 
-Totally! we currently support imgur embedding, though we hope to add more options in the future. Just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
+Totally! We currently support imgur embedding, though we hope to add more options in the future. Just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
 Protip: hover over gifs to see them animated
 
