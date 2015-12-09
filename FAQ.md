@@ -6,7 +6,7 @@ This is a list of frequently asked questions that end-users tend to have about t
 
 Euphoria uses [the twemoji set](http://twitter.github.io/twemoji/preview.html) as our base, with a few customizations. To make a grinning emoji, you would type `:grinning:`, which would look like :grinning:.
 
-Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?`, and `:bot:`.
+Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?:`, and `:bot:`.
 
 ### How do I change my nickname?
 
