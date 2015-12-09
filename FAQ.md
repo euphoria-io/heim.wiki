@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-This is a list of frequently asked questions that end-users tend to have.
+This is a list of frequently asked questions that end-users tend to have about the basics of using euphoria. It is intentionally kept brief in order to not end up with a massively sprawling FAQ. If any of your questions aren't answered here, feel free to ask in [&townhall](https://euphoria.io/room/townhall/). Technical questions about the code are better for [&heim](https://euphoria.io/room/heim/).
 
 ### How do I use emoji?
 
