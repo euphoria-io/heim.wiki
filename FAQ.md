@@ -12,13 +12,13 @@ Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bron
 
 Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
 
-Protip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if you wanted to autocomplete Neon:balloon:'s name, you could start typing "neo", hit the tab key, and it would autocomplete the full name.
+Tip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if you wanted to autocomplete Neon:balloon:'s name, you could start typing "neo", hit the tab key, and it would autocomplete the full name.
 
 ### Can I post pictures here?
 
 Totally! We currently support imgur embedding, though we hope to add more options in the future. Just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
-Protip: hover over gifs to see them animated
+Tip: hover over gifs to see them animated
 
 ### How does threading work?
 
@@ -28,7 +28,7 @@ To navigate, you can use the arrow keys or click on things you want to reply to.
 
 Threading can be a bit confusing at first, but people generally get the hang of it quickly. When to thread is more of an art than a science, and no one really has a perfect Right™ way to do it just yet, so don't stress too much. Generally speaking though, the rule of thumb is to thread deeper if you need to reply to a specific thing up-thread, or when the conversation diverges. 
 
-Protip: tab+enter will open a new pane for the thread you are currently in. This is handy if there is an active thread you want to follow that has scrolled off-screen from the main conversation
+Tip: tab+enter will open a new pane for the thread you are currently in. This is handy if there is an active thread you want to follow that has scrolled off-screen from the main conversation
 
 ### What other rooms exist and how do I find them?
 
