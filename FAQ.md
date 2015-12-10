@@ -12,7 +12,7 @@ Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bron
 
 Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
 
-Tip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if you wanted to autocomplete Neon:balloon:'s name, you could start typing "neo", hit the tab key, and it would autocomplete the full name.
+>Tip: to autocomplete nicknames of people you are talking to, type part of their name and hit the `tab` button. For instance, if you wanted to autocomplete Neon:balloon:'s name, you could start typing "neo", hit the tab key, and it would autocomplete the full name.
 
 ### Can I post pictures here?
 
