@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-This is a list of frequently asked questions that end-users tend to have about the basics of using Euphoria. It is intentionally kept brief in order to not end up with a massively sprawling FAQ. If any of your questions aren't answered here, feel free to ask in [&townhall](https://euphoria.io/room/townhall/). Technical questions about the code are better for [&heim](https://euphoria.io/room/heim/).
+This is a list of frequently asked questions that end-users tend to have about the basics of using Euphoria. It is intentionally kept brief in order to not end up with a massive FAQ. If any of your questions aren't answered here, feel free to ask in [&townhall](https://euphoria.io/room/townhall/). Technical questions about the code are better for [&heim](https://euphoria.io/room/heim/).
 
 ### How do I use emoji?
 
@@ -16,19 +16,19 @@ Tip: to autocomplete nicknames of people you are talking to, type part of their 
 
 ### Can I post pictures here?
 
-Totally! We currently support imgur embedding, though we hope to add more options in the future. Just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
+Totally! Right now we only support imgur embedding, but we hope to add more options in the future. Just upload a picture to [imgur](https://imgur.com), then post the direct link in chat and it will auto-embed. This also works for gifs. 
 
-Tip: hover over gifs to see them animated
+>Tip: hover over gifs to see them animated
 
 ### How does threading work?
 
-The idea is that people can have multiple conversations going on at the same time without trampling one another. It allows for more asynchronous conversation, and means you don't really have to jump in at the right second and yell loudly in order to be heard. 
+The idea is that people can have multiple conversations going on at the same time without trampling one another. Unlike traditional real-time chats, Euphoria allows for more asynchronous conversation, and you don't really have to jump in at the right second and yell loudly in order to be heard. 
 
-To navigate, you can use the arrow keys or click on things you want to reply to. The escape key will bring you back to the root level. 
+To navigate, you can use the arrow keys or click on things you want to reply to. The escape key will bring you back to the bottom of the page. 
 
 Threading can be a bit confusing at first, but people generally get the hang of it quickly. When to thread is more of an art than a science, and no one really has a perfect Right™ way to do it just yet, so don't stress too much. Generally speaking though, the rule of thumb is to thread deeper if you need to reply to a specific thing up-thread, or when the conversation diverges. 
 
-Tip: tab+enter will open a new pane for the thread you are currently in. This is handy if there is an active thread you want to follow that has scrolled off-screen from the main conversation
+>Tip: tab+enter will open a new pane for the thread you are currently in. This is handy if there is an active thread you want to follow that has scrolled off-screen from the main conversation.
 
 ### What other rooms exist and how do I find them?
 
@@ -40,7 +40,7 @@ Users cannot currently create rooms on their own, but they can be requested by [
 
 ### What is the left sidebar and how do I find it?
 
-The left sidebar is in **active development** and will change. Its not perfect, but contains some useful site features. 
+The left sidebar is in **active development** and will change. It's not perfect, but contains some useful site features. 
 
 To access the sidebar, click the button in the upper left, beside the room name. 
 
@@ -50,15 +50,9 @@ At the top of the bar, you'll find the option to create an account or sign into 
 
 ![notifications pane](http://i.imgur.com/fzXnPqf.png)
 
-At the bottom is the notifications section. You can control your desktop notifications- pausing them, getting no desktop notifications, getting notifications only when you are @mentioned, notifications for both @mentions and replies, or notifications for any new messages to the room. 
+At the bottom is the notifications section. You can control your desktop notifications— pausing them, getting no desktop notifications, getting notifications only when you are @mentioned, notifications for both @mentions and replies, or notifications for any new messages to the room. 
 
 Below the desktop notification menu is the section that notifies you of new messages to the room.
-
-### What is a room host?
-
-`fill in this section`
-
-`link to placeholder hosting wiki page`
 
 ### Is this project open source?
 
