@@ -10,7 +10,7 @@ Interested in writing a bot / library? [Euphoria API](https://github.com/euphori
 * https://github.com/cpalone/gobot
 
 ### Haskell
-* https://github.com/MicheleCastrovilli/EuPhBot
+* https://github.com/MicheleCastrovilli/Euphs
 
 ### Python
 * https://github.com/jedevc/EuPy *(discontinued)*
