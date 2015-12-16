@@ -15,3 +15,4 @@ Interested in writing a bot / library? [Euphoria API](https://github.com/euphori
 ### Python
 * https://github.com/jedevc/EuPy *(discontinued)*
 * https://github.com/CylonicRaider/basebot
+* https://github.com/rainbowbismuth/euphoria-py
