@@ -2,4 +2,4 @@ Our [core rules](https://euphoria.io/about/hosts) about room hosting aren't real
 
 ###Host Tools
 
-![test](http://i.imgur.com/UwdNTj5.png)
+![host toolbox](http://i.imgur.com/vh0G0tj.gif)
