@@ -8,6 +8,8 @@ To access the host toolbox, click `host` next to the room name on the top of the
 
 ![host toolbox](http://i.imgur.com/vh0G0tj.gif)
 
+###Room Policies & Culture
+
 We strongly recommend putting together a set of hosting guidelines specific to your room. What your guidelines look like depends on the culture of the specific community, and what their values are. 
 
 As examples, the hosting guidelines for the &queer room can be found [here](https://docs.google.com/document/d/1GNtoaezHneUESMhs8OFiw75B0CM5b1Z4UBEX720zWeM/edit) and the guidelines for &xkcd are [here](https://docs.google.com/document/d/15k8kwvmHQv-9g85b51KL-IDoynaVh4PDpo5Zhw4xJ8Q/edit#heading=h.39apvtbeivzd). They are very different documents, because the culture and styles of the two rooms are quite different and unique. 
