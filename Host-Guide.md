@@ -20,3 +20,7 @@ Some questions to consider when drafting your guidelines:
 * How does it believe hosts should interact with users? 
 * Should hosts try to private message individuals about issues in the room so as to avoid public callouts and potential embarrassment, or should such conversations happen publicly because transparency is important to your community? 
 * Does your community want hosts to always leave a message publicly to inform users that a message has been removed? Or are people okay with it being done quietly in some circumstances?
+
+###Contacting Staff & Further Help
+
+If you need any assistance or have questions, please feel free to contact us by [email](mailto:help@euphoria.io), pinging `@greenie` in [&townhall](https://euphoria.io/room/townhall/), or private messaging `@greenie`. General discussion regarding room hosting can also be done in [&townhall](https://euphoria.io/room/townhall/).
