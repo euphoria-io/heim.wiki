@@ -8,6 +8,10 @@ To access the host toolbox, click `host` next to the room name on the top of the
 
 ![host toolbox](http://i.imgur.com/vh0G0tj.gif)
 
+A prototype of private messaging was released specifically for hosts, as detailed [here](http://andeuphoria.tumblr.com/post/136694166017/happy-new-year):
+
+>This was an important feature for us to make available to hosts because it allows folks to privately contact users about an issue, rather that potentially escalating a minor situation or misunderstanding by having a public confrontation. Additionally, if a user has an issue they would like to bring to a host’s attention, they can ask the host to private message them, rather than having to do it publicly. 
+
 ###Room Policies & Culture
 
 We strongly recommend putting together a set of hosting guidelines specific to your room. What your guidelines look like depends on the culture of the specific community, and what their values are. 
@@ -19,7 +23,9 @@ Some questions to consider when drafting your guidelines:
 * What does your community value? 
 * How does it believe hosts should interact with users? 
 * Should hosts try to private message individuals about issues in the room so as to avoid public callouts and potential embarrassment, or should such conversations happen publicly because transparency is important to your community? 
-* Does your community want hosts to always leave a message publicly to inform users that a message has been removed? Or are people okay with it being done quietly in some circumstances?
+* Does your community want hosts to always comment publicly to inform users that a message has been removed? Or are people okay with it being done quietly in some circumstances?
+
+
 
 ###Contacting Staff & Further Help
 
