@@ -4,6 +4,6 @@ Our [core rules](https://euphoria.io/about/hosts) about room hosting aren't real
 
 To access the host toolbox, click `host` next to the room name on the top of the page. This will enter host mode. From here, you can select messages you want to take action on. You can select multiple messages at a time. The toolbox is located at the top of the left side panel. Once expanded, you can select whether to delete the message, ban the user, or private message the user. 
 
-:warning: Caution: deleting a message will also delete all child replies. Unbanning is currently difficult, so ban with care! :warning: 
+:warning: **Caution: deleting a message will also delete all child replies. Unbanning is currently difficult, so ban with care!**
 
 ![host toolbox](http://i.imgur.com/vh0G0tj.gif)
