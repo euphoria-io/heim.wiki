@@ -29,4 +29,4 @@ Some questions to consider when drafting your guidelines:
 
 ###Contacting Staff & Further Help
 
-If you need any assistance or have questions, please feel free to contact us by [email](mailto:help@euphoria.io), pinging `@greenie` in [&townhall](https://euphoria.io/room/townhall/), or private messaging `@greenie`. General discussion regarding room hosting can also be done in [&townhall](https://euphoria.io/room/townhall/).
+If you need any assistance or have questions, please feel free to contact us by [email](mailto:help@euphoria.io), or private message `@greenie`. General discussion regarding room hosting can also be done in [&townhall](https://euphoria.io/room/townhall/).
