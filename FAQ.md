@@ -2,6 +2,8 @@
 
 This is a list of frequently asked questions that end-users tend to have about the basics of using Euphoria. It is intentionally kept brief in order to not end up with a massive FAQ. If any of your questions aren't answered here, feel free to ask in [&townhall](https://euphoria.io/room/townhall/). Technical questions about the code are better for [&heim](https://euphoria.io/room/heim/).
 
+Euphoria is an early stage project and this document is subject to change.
+
 ### How do I use emoji?
 
 Euphoria uses [the twemoji set](http://twitter.github.io/twemoji/preview.html) as our base, with a few customizations. To make a grinning emoji, you would type `:grinning:`, which would look like :grinning:.
