@@ -10,6 +10,8 @@ Euphoria uses [the twemoji set](http://twitter.github.io/twemoji/preview.html) a
 
 Some additional Euphoria-specific emoji are: `:euphoria:`, `:euphoria!:`, `:bronze:`, `:bronze!?:`, and `:bot:`.
 
+You can mouse over emoji in chat to see what they are called.
+
 ### How do I change my nickname?
 
 Just click on your name in the input bar to change it. if your name is `jane`, you can change it to `jane :eggplant:` and poof, you’re an eggplant :eggplant:. 
