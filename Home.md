@@ -7,12 +7,12 @@ Interested in writing a bot / library? [Euphoria API](https://github.com/euphori
 ## Client libraries
 
 ### Go
-* https://github.com/cpalone/gobot
+* [gobot](https://github.com/cpalone/gobot)
 
 ### Haskell
-* https://github.com/MicheleCastrovilli/Euphs
+* [Euphs](https://github.com/MicheleCastrovilli/Euphs)
 
 ### Python
-* https://github.com/jedevc/EuPy *(discontinued)*
-* https://github.com/CylonicRaider/basebot
-* https://github.com/rainbowbismuth/euphoria-py
+* [EuPy](https://github.com/jedevc/EuPy) *(discontinued)*
+* [basebot](https://github.com/CylonicRaider/basebot)
+* [euphoria-py](https://github.com/rainbowbismuth/euphoria-py)
