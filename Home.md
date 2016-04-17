@@ -16,3 +16,7 @@ Interested in writing a bot / library? [Euphoria API](https://github.com/euphori
 * [EuPy](https://github.com/jedevc/EuPy) *(discontinued)*
 * [basebot](https://github.com/CylonicRaider/basebot)
 * [euphoria-py](https://github.com/rainbowbismuth/euphoria-py)
+
+## Metabots
+* [BotBot](https://github.com/ArkaneMoose/BotBot)
+* [Phlang](https://github.com/jedevc/Phlang)
