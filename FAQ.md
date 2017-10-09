@@ -48,7 +48,7 @@ The left sidebar is in **active development** and will change. It's not perfect,
 
 To access the sidebar, click the button in the upper left, beside the room name. 
 
-![left sidebar](http://i.imgur.com/04qqYxM.png)
+![left sidebar](https://i.imgur.com/2eojCHr.png)
 
 At the top of the bar, you'll find the option to create an account or sign into your existing account. If you are already signed in, it will be reflected there. Below this is the "conversations" section, which informs you when there has been activity in older threads. You can click them to view more details in a pop-out, and it also gives you the option to open that thread in a new pane. This can be super handy if there is an active thread you want to keep an eye on, but it has scrolled off the main page. 
 
