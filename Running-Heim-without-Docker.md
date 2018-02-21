@@ -53,13 +53,11 @@ The following tools are employed by Euphoria in addition:
 
         git clone https://github.com/euphoria-io/heim
 
-    or obtain a checkout of the Heim repository at `$HOME/heim`
-    otherwise. In the repository, run
+    (to check the repository out into `$HOME/heim`). In the repository, run
 
         git submodule update --init
 
-    or fetch the dependency repository otherwise.
-
+    (to fetch the dependency repository).
 
 5.  **Create the database and its (DB) user.** We call the database
     (imaginatively) `heim`, and its user `heim` as well (remark that the
@@ -91,7 +89,7 @@ The following tools are employed by Euphoria in addition:
         ln -s $HOME/heim go/src/euphoria.io
         ln -s $HOME/heim/_deps/node_modules heim/client
 
-    For the following step, ensure that `$GOPATH` includes `$HOME/go` and
+    For the following steps, ensure that `$GOPATH` includes `$HOME/go` and
     `$HOME/heim/_deps/godeps` (in that order), and that `$PATH` includes
     `$HOME/heim/client/node_modules/bin`.
 
