@@ -91,7 +91,7 @@ The following tools are employed by Euphoria in addition:
 
     For the following steps, ensure that `$GOPATH` includes `$HOME/go` and
     `$HOME/heim/_deps/godeps` (in that order), and that `$PATH` includes
-    `$HOME/heim/client/node_modules/bin`.
+    `$HOME/heim/client/node_modules/.bin`.
 
 8.  **Build the backend.** From a shell of the `heim` user, run
 
