@@ -4,20 +4,20 @@ Euphoria is under early development, and this Wiki is no exception. If there's s
 Interested in writing a bot / library? See the [Euphoria API](https://github.com/euphoria-io/heim/blob/master/doc/api.md)!
 
 ## Client libraries
-...Exist for some programming languages, and are listed below.
+...exist for some programming languages, and are listed below. Although most of them have seen no development activity for some years, so has Euphoria itself, so that they should all more-or-less work.
 
 ### Go
-* [gobot](https://github.com/cpalone/gobot)
+* [gobot](https://github.com/cpalone/gobot) *(probably discontinued)*
 
 ### Haskell
-* [EuphApi](https://github.com/Garmelon/EuphApi)
-* [Euphs](https://github.com/MicheleCastrovilli/Euphs)
+* [EuphApi](https://github.com/Garmelon/EuphApi) *(under development)*
+* [Euphs](https://github.com/MicheleCastrovilli/Euphs) *(probably discontinued)*
 
 ### Python
 * [EuPy](https://github.com/jedevc/EuPy) *(discontinued)*
-* [basebot](https://github.com/CylonicRaider/basebot)
-* [euphoria-py](https://github.com/rainbowbismuth/euphoria-py)
-* [yaboli](https://github.com/Garmelon/yaboli)
+* [basebot](https://github.com/CylonicRaider/basebot) *(maintained)*
+* [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) *(probably discontinued)*
+* [yaboli](https://github.com/Garmelon/yaboli) *(maintained)*
 
 ## Metabots
 By number, most Euphoria bots are spawned off "metabots", which manage the entire life cycle of their "botlings" via chat commands.
