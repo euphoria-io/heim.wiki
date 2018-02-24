@@ -18,6 +18,7 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 * [basebot](https://github.com/CylonicRaider/basebot) *(maintained)*
 * [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) *(probably discontinued)*
 * [yaboli](https://github.com/Garmelon/yaboli) *(maintained)*
+* [karelia](https://github.com/PouncySilverkitten/karelia) *(maintained)*
 
 ## Metabots
 By number, most Euphoria bots are spawned off "metabots", which manage the entire life cycle of their "botlings" via chat commands.
