@@ -39,7 +39,7 @@ The following tools are employed by Euphoria in addition:
 
         adduser --system --group --shell /bin/sh --home /var/lib/heim heim
 
-    For the following steps, *from the shell of the `heim` user* implies that
+    For the following steps, *from a shell of the `heim` user* implies that
     the current directory is `$HOME`.
 
 3.  **Install the `sql-migrate` tool.** From a shell of the `heim` user, run
@@ -128,6 +128,8 @@ The following tools are employed by Euphoria in addition:
       (consult your Sentry instance for more information, or enter something
       nonsensical here).
 
-    **Note:** This step can be particularly resource-intensive!
+    **Note:** This step can be particularly resource-intensive. The vanilla
+    frontend's build process depends on old Node.js functionality and might
+    crash on newer systems; the Dockerfiles use Ubuntu 14.04 Trusty Tahr.
 
 — TBC —
