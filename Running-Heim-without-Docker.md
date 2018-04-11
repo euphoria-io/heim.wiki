@@ -108,7 +108,7 @@ The following tools are employed by Euphoria in addition:
     `golang.org/x/sys/unix`); obtaining those using `go get` explicitly
     *might* work around the issue.
 
-9.  **Build the fronend.** From a shell of the `heim` user, run
+9.  **Build the frontend.** From a shell of the `heim` user, run
 
         cd heim/client
         NODE_ENV=... HEIM_ORIGIN=... EMBED_ORIGIN=...
@@ -117,14 +117,14 @@ The following tools are employed by Euphoria in addition:
 
     substituting appropriate values for the variables, where:
 
-    - `$NODE_ENV` is one of `development` or `production`,
-    - `$HEIM_ORIGIN` is the origin the Heim instance will serve
+    - `NODE_ENV` is one of `development` or `production`,
+    - `HEIM_ORIGIN` is the origin the Heim instance will serve
       (e.g. `https://euphoria.io`),
-    - `$HEIM_PREFIX` is the path prefix for the frontend
-      (e.g. `/dev/chromakode`),
-    - `$EMBED_ORIGIN` is the origin where embeds will be served from
+    - `HEIM_PREFIX` is the path prefix for the frontend
+      (e.g. `/dev/chromakode`, or the empty string),
+    - `EMBED_ORIGIN` is the origin where embeds will be served from
       (e.g. `https://embed.space`),
-    - `$SENTRY_ENDPOINT` (optional) is where the error reporter will send to
+    - `SENTRY_ENDPOINT` (optional) is where the error reporter will send to
       (consult your Sentry instance for more information, or enter something
       nonsensical here).
 
