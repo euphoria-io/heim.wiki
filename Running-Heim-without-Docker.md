@@ -120,7 +120,7 @@ The following tools are employed by Euphoria in addition:
     - `NODE_ENV` is one of `development` or `production`,
     - `HEIM_ORIGIN` is the origin the Heim instance will serve
       (e.g. `https://euphoria.io`),
-    - `HEIM_PREFIX` is the path prefix for the frontend
+    - `HEIM_PREFIX` (optional) is the path prefix for the frontend
       (e.g. `/dev/chromakode`, or the empty string),
     - `EMBED_ORIGIN` is the origin where embeds will be served from
       (e.g. `https://embed.space`),
@@ -128,8 +128,44 @@ The following tools are employed by Euphoria in addition:
       (consult your Sentry instance for more information, or enter something
       nonsensical here).
 
-    **Note:** This step can be particularly resource-intensive. The vanilla
-    frontend's build process depends on old Node.js functionality and might
-    crash on newer systems; the Dockerfiles use Ubuntu 14.04 Trusty Tahr.
+    **Note:** This step can be particularly resource-intensive, regardless of
+    Docker. The vanilla frontend's build process depends on old Node.js
+    functionality and might not work on newer systems; the Dockerfiles use
+    Ubuntu 14.04 Trusty Tahr.
 
-— TBC —
+10. **Prepare the Heim configuration.** Create a copy of the `heim.yml` file
+    from the source repository by running from a shell of the `heim` user:
+
+        cp heim/heim.yml heim.yml
+
+    and edit it to have the following contents:
+
+        cluster:
+          etcd-host: mock
+          server-id: test
+        database:
+          dsn: postgres://heim:heimlich@localhost/heim?sslmode=disable
+        email:
+          server: $stdout
+        kms:
+          aes256:
+            key-file: /var/lib/heim/heim/backend/console/keys/masterkey
+
+        set_insecure_cookies: false  # As necessary.
+        allow_room_creation: false  # As necessary.
+
+    (You might wish to set restrictive file permissions because it includes
+    the database password.)
+
+11. **Start the servers.** From a shell of the `heim` user, run the Heim
+    backend:
+
+        heimctl -config heim.yml serve -static heim/client/build/heim \
+          -http $HEIM_PORT
+
+    From another shell of the `heim` user, run the embed server:
+
+        heimctl serve-embed -static heim/client/build/embed \
+          -http $EMBED_PORT
+
+    In both cases, substitute appropriate values for the `*_PORT` variables.
