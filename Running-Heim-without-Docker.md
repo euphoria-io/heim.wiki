@@ -161,7 +161,7 @@ The following tools are employed by Euphoria in addition:
     backend:
 
         heimctl -config heim.yml serve -static heim/client/build/heim \
-          -http $HEIM_PORT
+          -email-templates heim/client/build/email -http $HEIM_PORT
 
     From another shell of the `heim` user, run the embed server:
 
