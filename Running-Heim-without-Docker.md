@@ -125,8 +125,8 @@ The following tools are employed by Euphoria in addition:
     - `EMBED_ORIGIN` is the origin where embeds will be served from
       (e.g. `https://embed.space`),
     - `SENTRY_ENDPOINT` (optional) is where the error reporter will send to
-      (consult your Sentry instance for more information, or enter something
-      nonsensical here).
+      (consult your Sentry instance for more information, or enter an empty
+      string to disable error reporting).
 
     **Note:** This step can be particularly resource-intensive, regardless of
     Docker. The vanilla frontend's build process depends on old Node.js
