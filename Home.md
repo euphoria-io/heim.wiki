@@ -13,6 +13,9 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 * [EuphApi](https://github.com/Garmelon/EuphApi) *(maintained)*
 * [Euphs](https://github.com/MicheleCastrovilli/Euphs) *(probably discontinued)*
 
+### Node.js
+* [euphoria-connection](https://github.com/kaliumxyz/euphoria-connection) [[NPM](https://npmjs.com/package/euphoria-connection)] *(maintained)*
+
 ### Python
 * [basebot](https://github.com/CylonicRaider/basebot) *(maintained)*
 * [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) *(probably discontinued)*
