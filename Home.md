@@ -21,6 +21,7 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 * [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) *(probably discontinued)*
 * [EuPy](https://github.com/jedevc/EuPy) *(discontinued)*
 * [karelia](https://github.com/PouncySilverkitten/karelia) *(maintained)*
+* [literate-banana](https://github.com/totallyhuman/literate-banana) *(maintained)*
 * [yaboli](https://github.com/Garmelon/yaboli) *(maintained)*
 
 ## Metabots
