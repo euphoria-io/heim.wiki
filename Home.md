@@ -7,25 +7,25 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 ...exist for some programming languages, and are listed below. Although most of them have seen no development activity for some years, so has Euphoria itself, so that they should all more-or-less work.
 
 ### Go
-* [gobot](https://github.com/cpalone/gobot) <font color=orange>*(probably discontinued)*</span>
+* [gobot](https://github.com/cpalone/gobot) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 
 ### Haskell
-* [EuphApi](https://github.com/Garmelon/EuphApi) *(probably discontinued)*
-* [Euphs](https://github.com/MicheleCastrovilli/Euphs) *(probably discontinued)*
+* [EuphApi](https://github.com/Garmelon/EuphApi) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
+* [Euphs](https://github.com/MicheleCastrovilli/Euphs) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 
 ### Java
-* [euphoria-java](https://github.com/TauNeutrin0/euphoria-java) *(probably discontinued)*
+* [euphoria-java](https://github.com/TauNeutrin0/euphoria-java) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 
 ### Node.js
-* [euphoria-connection](https://github.com/kaliumxyz/euphoria-connection) [[NPM](https://npmjs.com/package/euphoria-connection)] *(sparsely maintained)*
+* [euphoria-connection](https://github.com/kaliumxyz/euphoria-connection) [![NPM](https://img.shields.io/badge/-NPM-lightgrey)](https://npmjs.com/package/euphoria-connection) ![(sparsely maintained)](https://img.shields.io/badge/-sparsely%20maintained-yellow)
 
 ### Python
-* [basebot](https://github.com/CylonicRaider/basebot) *(sparsely maintained)*
-* [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) *(probably discontinued)*
-* [EuPy](https://github.com/jedevc/EuPy) *(discontinued)*
-* [karelia](https://github.com/PouncySilverkitten/karelia) *(probably discontinued)*
-* [literate-banana](https://github.com/totallyhuman/literate-banana) *(probably discontinued)*
-* [yaboli](https://github.com/Garmelon/yaboli) *(sparsely maintained)*
+* [basebot](https://github.com/CylonicRaider/basebot) ![(sparsely maintained)](https://img.shields.io/badge/-sparsely%20maintained-yellow)
+* [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
+* [EuPy](https://github.com/jedevc/EuPy) ![(discontinued)](https://img.shields.io/badge/-discontinued-red)
+* [karelia](https://github.com/PouncySilverkitten/karelia) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
+* [literate-banana](https://github.com/totallyhuman/literate-banana) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
+* [yaboli](https://github.com/Garmelon/yaboli) ![(sparsely maintained)](https://img.shields.io/badge/-sparsely%20maintained-yellow)
 
 ## Metabots
 By number, most Euphoria bots are spawned off "metabots", which manage the entire life cycle of their "botlings" via chat commands.
