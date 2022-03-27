@@ -46,9 +46,11 @@ Common Packet Components
 Some common definitions used across many packets.
 
 <h4>timestamps</h4>
-The heim API uses timestamps to synchronize clients and server. These timestamps are long integers containing the number of seconds since the [Unix Epoch](http://en.wikipedia.org/wiki/Unix_time) in the GMT time zone. When sending the server timestamps, the same format is expected. 
+
+The heim API uses timestamps to synchronize clients and server. These timestamps are long integers containing the number of seconds since the [Unix Epoch](https://en.wikipedia.org/wiki/Unix_time) in the GMT time zone. When sending the server timestamps, the same format is expected. 
 
 <h4>user</h4>
+
 | Field | Type | Description |
 | ----: | :------- |:--------|
 | id  | string | Global id of the user. Will be the same across rooms regardless of display name. Always begins with the string 'agent:'. |
@@ -56,6 +58,7 @@ The heim API uses timestamps to synchronize clients and server. These timestamps
 | server_id  | string | Identity of the heim server this user is connected to. |
 | server_era  | string | Internal heim API data. |
 | session_id  | string | Unique id of the users session. Combination of the users id and a per-session-nonce |
+
 Sample:
 ```js
 {
@@ -68,6 +71,7 @@ Sample:
 ```
 
 <h4>message</h4>
+
 | Field | Type | Description |
 | ----: | :------- |:--------|
 | time | [timestamp](#timestamps) | Time when server received the clients' send packet. |
@@ -426,6 +430,7 @@ Ping events are used by the server to detect clients that have frozen or timed o
 | ----: | :------- |:--------|
 | time | [timestamp](#timestamps) | Time when this ping was generated. |
 | next | [timestamp](#timestamps) | Scheduled time for next ping-event. |
+
 Sample:
 ```js
 {
@@ -447,6 +452,7 @@ A snapshot event is sent when a client first connects and acts as a combination 
 | version | string | Git hash of the current server build. |
 | listing | list of [user](#user)| Current users in this room. |
 | log | list of [message](#message) | Up to 50 messages of backlog. Equivalent to calling [log](#log). |
+
 Sample:
 ```js
 {
