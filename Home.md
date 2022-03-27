@@ -10,6 +10,7 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 * [gobot](https://github.com/cpalone/gobot) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 
 ### Haskell
+* [haboli](https://github.com/Garmelon/haboli) ![(sparsely maintained)](https://img.shields.io/badge/-sparsely%20maintained-yellow)
 * [EuphApi](https://github.com/Garmelon/EuphApi) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 * [Euphs](https://github.com/MicheleCastrovilli/Euphs) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 
