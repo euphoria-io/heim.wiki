@@ -25,7 +25,7 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 * [euphoria-py](https://github.com/rainbowbismuth/euphoria-py) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
 * [EuPy](https://github.com/jedevc/EuPy) ![(discontinued)](https://img.shields.io/badge/-discontinued-red)
 * [karelia](https://github.com/PouncySilverkitten/karelia) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
-* [literate-banana](https://github.com/totallyhuman/literate-banana) ![(probably discontinued)](https://img.shields.io/badge/-probably%20discontinued-orange)
+* [literate-banana](https://github.com/totallyhuman/literate-banana) ![(discontinued)](https://img.shields.io/badge/-discontinued-red)
 * [yaboli](https://github.com/Garmelon/yaboli) ![(sparsely maintained)](https://img.shields.io/badge/-sparsely%20maintained-yellow)
 
 ## Metabots
