@@ -29,7 +29,7 @@ Interested in writing a bot / library? See the [Euphoria API](https://github.com
 * [yaboli](https://github.com/Garmelon/yaboli) ![(sparsely maintained)](https://img.shields.io/badge/-sparsely%20maintained-yellow)
 
 ### Rust
-* [euphoxide](https://github.com/Garmelon/euphoxide)
+* [euphoxide](https://github.com/Garmelon/euphoxide) ![(maintained)](https://img.shields.io/badge/-maintained-green)
 
 ## Metabots
 By number, most Euphoria bots are spawned off "metabots", which manage the entire life cycle of their "botlings" via chat commands.
